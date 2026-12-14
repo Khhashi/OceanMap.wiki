@@ -11,7 +11,7 @@ OceanMap has documents, but no app code yet. There are no setup steps yet. This 
 ## Open a pull request
 
 1. Make a branch for your change.
-2. Keep each pull request focused on one issue, preferably under 300 lines.
+2. Keep each pull request focused on one issue, with about 150–200 lines of code. If an issue needs more, split it into smaller sub-issues first.
 3. Explain what changed and why. Update the related documents.
 4. Add tests when there is app code.
 5. Ask for review when the checks pass.
